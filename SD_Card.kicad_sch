@@ -1210,7 +1210,7 @@
 		)
 		(uuid "268297db-597e-4a3c-a01b-2ad2134c3b4e")
 	)
-	(text "SD Card\n"
+	(text "Flash"
 		(exclude_from_sim no)
 		(at 73.66 74.93 0)
 		(effects
